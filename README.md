@@ -1,2 +1,2 @@
 # Flight-Delay-Prediction-on-Bureau-of-Transportation-Statistics-Data
-Flight Delay Prediction on Bureau of Transportation Statistics Data
+In this project I performed Exploratory Data Analysis(EDA) to summarize & visualize 2201 flight data with 13 features for analysis. Pre-processed the data & predicted flight delays using Logistic Regression,from scratch, achieving 81% accuracy. Improved model accuracy to 87% by feature selection using Chi-Squared Statistical Test
